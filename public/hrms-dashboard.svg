@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620" fill="none">
+  <rect x="8" y="8" width="744" height="604" rx="28" fill="#DDE5D7"/>
+  <rect x="28" y="28" width="704" height="564" rx="20" fill="#F8FAF6" stroke="#C9D2C2"/>
+  <rect x="28" y="28" width="128" height="564" rx="20" fill="#1A2417"/>
+  <rect x="28" y="28" width="128" height="54" rx="20" fill="#1A2417"/>
+  <circle cx="59" cy="55" r="13" fill="#A9CE62"/>
+  <path d="M54 55h10M59 50v10" stroke="#1A2417" stroke-width="2" stroke-linecap="round"/>
+  <rect x="78" y="47" width="55" height="8" rx="4" fill="#EEF5E7"/>
+  <g fill="#AEB9A7">
+    <rect x="48" y="105" width="88" height="32" rx="8"/>
+    <rect x="48" y="149" width="88" height="32" rx="8"/>
+    <rect x="48" y="193" width="88" height="32" rx="8"/>
+    <rect x="48" y="237" width="88" height="32" rx="8"/>
+  </g>
+  <g fill="#5F6E58">
+    <rect x="60" y="115" width="58" height="6" rx="3"/>
+    <rect x="60" y="159" width="48" height="6" rx="3"/>
+    <rect x="60" y="203" width="62" height="6" rx="3"/>
+    <rect x="60" y="247" width="54" height="6" rx="3"/>
+  </g>
+  <rect x="48" y="291" width="88" height="34" rx="8" fill="#A9CE62"/>
+  <rect x="60" y="305" width="50" height="6" rx="3" fill="#26321F"/>
+  <rect x="178" y="48" width="534" height="70" rx="12" fill="#FFFFFF" stroke="#DDE3D8"/>
+  <circle cx="210" cy="83" r="18" fill="#EAF3DC"/>
+  <path d="M204 83h12M210 77v12" stroke="#5C7E34" stroke-width="2" stroke-linecap="round"/>
+  <rect x="238" y="68" width="116" height="12" rx="6" fill="#26321F"/>
+  <rect x="238" y="88" width="82" height="8" rx="4" fill="#A5AEA0"/>
+  <rect x="602" y="68" width="82" height="30" rx="15" fill="#EDF4E4"/>
+  <circle cx="626" cy="83" r="8" fill="#A9CE62"/>
+  <rect x="178" y="136" width="534" height="112" rx="12" fill="#FFFFFF" stroke="#DDE3D8"/>
+  <text x="198" y="163" fill="#26321F" font-family="Arial, sans-serif" font-size="16" font-weight="700">Workforce overview</text>
+  <g>
+    <rect x="198" y="178" width="118" height="52" rx="8" fill="#F0F4EC"/>
+    <text x="210" y="197" fill="#78836F" font-family="Arial, sans-serif" font-size="10">EMPLOYEES</text>
+    <text x="210" y="220" fill="#26321F" font-family="Arial, sans-serif" font-size="22" font-weight="700">248</text>
+    <rect x="326" y="178" width="118" height="52" rx="8" fill="#EDF4E4"/>
+    <text x="338" y="197" fill="#78836F" font-family="Arial, sans-serif" font-size="10">PRESENT</text>
+    <text x="338" y="220" fill="#26321F" font-family="Arial, sans-serif" font-size="22" font-weight="700">231</text>
+    <rect x="454" y="178" width="118" height="52" rx="8" fill="#FFF4DF"/>
+    <text x="466" y="197" fill="#78836F" font-family="Arial, sans-serif" font-size="10">ON LEAVE</text>
+    <text x="466" y="220" fill="#26321F" font-family="Arial, sans-serif" font-size="22" font-weight="700">12</text>
+    <rect x="582" y="178" width="110" height="52" rx="8" fill="#F7ECE8"/>
+    <text x="594" y="197" fill="#78836F" font-family="Arial, sans-serif" font-size="10">ABSENT</text>
+    <text x="594" y="220" fill="#26321F" font-family="Arial, sans-serif" font-size="22" font-weight="700">5</text>
+  </g>
+  <rect x="178" y="266" width="326" height="218" rx="12" fill="#FFFFFF" stroke="#DDE3D8"/>
+  <text x="198" y="293" fill="#26321F" font-family="Arial, sans-serif" font-size="16" font-weight="700">Attendance trends</text>
+  <path d="M198 446H484M198 446V314" stroke="#E2E6DD" stroke-width="1"/>
+  <g stroke="#EDF0E9" stroke-width="1">
+    <path d="M198 414H484"/><path d="M198 382H484"/><path d="M198 350H484"/>
+  </g>
+  <path d="M198 414C236 400 257 408 294 384C332 360 352 378 389 348C418 325 449 338 484 315" stroke="#789E42" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#789E42"><circle cx="198" cy="414" r="5"/><circle cx="294" cy="384" r="5"/><circle cx="389" cy="348" r="5"/><circle cx="484" cy="315" r="5"/></g>
+  <rect x="522" y="266" width="190" height="218" rx="12" fill="#FFFFFF" stroke="#DDE3D8"/>
+  <text x="542" y="293" fill="#26321F" font-family="Arial, sans-serif" font-size="16" font-weight="700">Departments</text>
+  <g>
+    <rect x="542" y="318" width="150" height="30" rx="8" fill="#F0F4EC"/><rect x="554" y="328" width="62" height="8" rx="4" fill="#789E42"/><rect x="622" y="328" width="58" height="8" rx="4" fill="#DDE5D7"/>
+    <rect x="542" y="358" width="150" height="30" rx="8" fill="#F0F4EC"/><rect x="554" y="368" width="48" height="8" rx="4" fill="#A9CE62"/><rect x="608" y="368" width="72" height="8" rx="4" fill="#DDE5D7"/>
+    <rect x="542" y="398" width="150" height="30" rx="8" fill="#F0F4EC"/><rect x="554" y="408" width="78" height="8" rx="4" fill="#D2A66A"/><rect x="638" y="408" width="42" height="8" rx="4" fill="#DDE5D7"/>
+  </g>
+  <rect x="178" y="502" width="534" height="68" rx="12" fill="#FFFFFF" stroke="#DDE3D8"/>
+  <text x="198" y="530" fill="#26321F" font-family="Arial, sans-serif" font-size="14" font-weight="700">Recent requests</text>
+  <circle cx="207" cy="552" r="8" fill="#A9CE62"/>
+  <rect x="223" y="548" width="92" height="8" rx="4" fill="#78836F"/>
+  <rect x="532" y="542" width="156" height="20" rx="10" fill="#EDF4E4"/>
+  <rect x="548" y="550" width="78" height="6" rx="3" fill="#789E42"/>
+</svg>
