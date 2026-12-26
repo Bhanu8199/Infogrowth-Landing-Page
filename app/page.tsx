@@ -7,11 +7,11 @@ const REGISTER_URL = "https://hrms-jet-eight.vercel.app/register";
 const LOGIN_URL = "https://hrms-jet-eight.vercel.app/login";
 
 const steps = [
-  ["01", "Create or join", "Sign in with Google and create your company, or join one with an HR invitation."],
-  ["02", "Set up the organization", "Add departments, shifts, leave policies, holidays and attendance rules."],
-  ["03", "Onboard your people", "Invite new hires, track submissions, or import employees in bulk."],
-  ["04", "Run it day to day", "Track attendance, approve requests, run payroll and publish payslips."],
-];
+  ["01", "Get started", "Sign up to create your account and launch your company workspace, or join an existing organization through an HR invitation.", "user"],
+  ["02", "Set up your organization", "Configure departments, shifts, leave policies, holidays and attendance rules.", "office"],
+  ["03", "Onboard your people", "Invite new hires, track submissions and import employee records in bulk.", "people"],
+  ["04", "Manage daily operations", "Track attendance, approve requests, process payroll and publish payslips.", "chart"],
+] as const;
 
 const services = [
   ["Staffing Services", "Find skilled professionals for your teams, from single hires to larger programs."],
@@ -31,13 +31,21 @@ export default function Home() {
           <span className="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3" /><path d="M3.5 19v-1a5.5 5.5 0 0 1 11 0v1M16 6a3 3 0 0 1 0 5M17.5 14a4.5 4.5 0 0 1 3 4.2V19" /></svg>
           </span>
-          <span>InfoGrowth <b>People</b></span>
+          <span className="brand-copy">
+            <span className="brand-name">InfoGrowth <b>People</b></span>
+            <span className="brand-tagline">Human Resource Management</span>
+          </span>
         </a>
-        <ResponsiveNavigation />
+        <ResponsiveNavigation loginUrl={LOGIN_URL} registerUrl={REGISTER_URL} />
         <div className="header-actions">
           <ThemeToggle />
-          <a className="sign-in" href={LOGIN_URL}>Sign In</a>
-          <a className="sign-up" href={REGISTER_URL}>Sign Up</a>
+          <a className="sign-in header-auth" href={LOGIN_URL}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h6v16h-6M10 17l5-5-5-5m5 5H3" /></svg>
+            Sign In
+          </a>
+          <a className="sign-up header-auth" href={REGISTER_URL}>
+            Get Started <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
         </div>
       </header>
 
@@ -73,11 +81,35 @@ export default function Home() {
 
         <section className="how-section shell" id="how">
           <p className="section-kicker">How it works</p>
-          <h2>Up and running in four steps</h2>
-          <div className="steps-grid">
-            {steps.map(([number, title, text]) => (
-              <article className="step" key={number}>
-                <span>{number}</span>
+          <h2>Up and running in four simple steps</h2>
+          <div className="steps-grid" role="list" aria-label="Four steps to get started" tabIndex={0}>
+            {steps.map(([number, title, text, icon]) => (
+              <article className="step" key={number} role="listitem">
+                <div className="step-meta">
+                  <span className="step-number">{number}</span>
+                  <span className="step-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      {icon === "user" ? (
+                        <>
+                          <circle cx="9" cy="8" r="3" />
+                          <path d="M3.5 20v-1a5.5 5.5 0 0 1 11 0v1M18 7v6m-3-3h6" />
+                        </>
+                      ) : icon === "office" ? (
+                        <>
+                          <path d="M4 21h16M6 21V4h8v17M14 9h4v12" />
+                          <path d="M9 8h2m-2 4h2m-2 4h2m6-4h.01m-.01 4h.01" />
+                        </>
+                      ) : icon === "people" ? (
+                        <>
+                          <circle cx="9" cy="8" r="3" />
+                          <path d="M3.5 20v-1a5.5 5.5 0 0 1 11 0v1M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4v.6" />
+                        </>
+                      ) : (
+                        <path d="M4 20V14m5 6V9m5 11V12m5 8V5M2 20h20" />
+                      )}
+                    </svg>
+                  </span>
+                </div>
                 <h3>{title}</h3>
                 <p>{text}</p>
               </article>
@@ -85,7 +117,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="payroll-section shell">
+        <section className="payroll-section shell" id="payroll">
           <div className="payroll-card">
             <div className="payroll-head"><strong>Payroll · December 2026</strong><span>Open month</span></div>
             <div className="metric-grid">
