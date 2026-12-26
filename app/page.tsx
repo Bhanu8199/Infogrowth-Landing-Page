@@ -50,7 +50,6 @@ export default function Home() {
               <a className="button-primary" href={REGISTER_URL}>Get Started <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
               <a className="button-secondary" href="#contact">Talk to us</a>
             </div>
-            <p className="sign-in-note">Sign in with Gmail or Google Workspace. No password to remember.</p>
           </div>
           <div className="hero-visual">
             <Image
